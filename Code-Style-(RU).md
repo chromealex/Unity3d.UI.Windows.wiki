@@ -128,7 +128,7 @@ public const int PARAM_SOMETHING_LONG = 123;
 В идеале слово return должно употребляться единожды в методе.
 
 ```
-int Method() {
+private int Method() {
 
 	var result = 123;
 
@@ -203,6 +203,15 @@ public static void Method() {}
 ```
 
 Важно понимать, что важнее scope. Если метод недоступен (например, private), то static он или нет уже не важно.
+
+Также независимо от scope обязательно его указание:
+
+```
+private void Method() {
+}
+```
+
+Это нужно опять же для более быстрого прочтения кода.
 
 # Вызов методов
 
