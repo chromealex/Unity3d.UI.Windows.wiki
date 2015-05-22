@@ -36,10 +36,6 @@ namespace MW2.Gameplay.Scene {
 }
 ```
 
-Все скрипты проекта должны находиться под namespace MW2.
-Дальше уже по смыслу существуют разделения:
-
-![structure](https://github.com/ZillionWhalesLtd/Mushroom-Wars-2/wiki/images/structure.png)
 # Холивар на тему скобок.
 
 Я привык писать скобки {} в конце строки. Объяснить причину этого не могу, это привычка.
