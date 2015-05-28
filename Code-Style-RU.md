@@ -58,7 +58,7 @@ if (...) {
 
 ```
 if (a == true) xxx
-If (b == null) xxx
+if (b == null) xxx
 ```
 
 # Холивар на тему однострочных if
@@ -204,7 +204,7 @@ public enum Type : byte {
 
 # Объявление методов
 
-При объявлении методов пишется сначала scope, а затем static, virtual, override.
+При объявлении методов пишется сначала scope, а затем static, virtual, override. Само название метода начинается с большой буквы.
 
 ```
 public static void Method() {}
