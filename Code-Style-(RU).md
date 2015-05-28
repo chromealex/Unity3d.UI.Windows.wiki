@@ -1,0 +1,1 @@
+New link: https://github.com/chromealex/Unity3d.UI.Windows/wiki/Code-Style-RU
