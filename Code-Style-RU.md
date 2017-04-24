@@ -230,9 +230,9 @@ this.gameObject.SetActive(active: true);
 this.image.SetStates(mainState: true, otherState: false, value: 5f);
 ```
 
-# Editor-функционал
+# Editor-функциональность
 
-Весь функционал, который хочется делать исключительно в Editor'е должен находиться в ifdef'е UNITY_EDITOR. Таким образом этот код никогда не попадет в продакшн.
+Вся функциональность, которую хочется делать исключительно в Editor'е должна находиться в ifdef'е UNITY_EDITOR. Таким образом этот код никогда не попадет в прод версию.
 
 ```
 #if UNITY_EDITOR
